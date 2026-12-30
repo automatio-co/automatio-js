@@ -1,0 +1,53 @@
+{
+  "name": "@automatio-ai/anthropic",
+  "version": "0.1.0",
+  "description": "Automatio tools for the Anthropic SDK's tool runner: give a task to a separate agent, search the web, read a page, take a screenshot",
+  "keywords": [
+    "anthropic",
+    "claude",
+    "automatio",
+    "ai-agent",
+    "web-search",
+    "tools"
+  ],
+  "license": "MIT",
+  "author": "Automatio <support@automatio.ai> (https://automatio.ai)",
+  "homepage": "https://automatio.ai",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/automatio-co/automatio-js.git",
+    "directory": "packages/anthropic"
+  },
+  "bugs": "https://github.com/automatio-co/automatio-js/issues",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "automatio": "^0.1.0"
+  },
+  "peerDependencies": {
+    "@anthropic-ai/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@anthropic-ai/sdk": "^1.25.0"
+  }
+}

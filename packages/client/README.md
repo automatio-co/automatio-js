@@ -45,6 +45,6 @@ const { search } = agentTools();
 // search.name, search.description, search.inputSchema, await search.execute({ query: "heat pumps" })
 ```
 
-Ready packages: [`@automatio-ai/ai-sdk`](https://www.npmjs.com/package/@automatio-ai/ai-sdk), [`@automatio-ai/langchain`](https://www.npmjs.com/package/@automatio-ai/langchain), [`@automatio-ai/mastra`](https://www.npmjs.com/package/@automatio-ai/mastra), [`@automatio-ai/openai-agents`](https://www.npmjs.com/package/@automatio-ai/openai-agents), [`@automatio-ai/voltagent`](https://www.npmjs.com/package/@automatio-ai/voltagent), [`genkitx-automatio`](https://www.npmjs.com/package/genkitx-automatio).
+Ready packages: [`@automatio-ai/ai-sdk`](https://www.npmjs.com/package/@automatio-ai/ai-sdk), [`@automatio-ai/langchain`](https://www.npmjs.com/package/@automatio-ai/langchain), [`@automatio-ai/mastra`](https://www.npmjs.com/package/@automatio-ai/mastra), [`@automatio-ai/openai-agents`](https://www.npmjs.com/package/@automatio-ai/openai-agents), [`@automatio-ai/voltagent`](https://www.npmjs.com/package/@automatio-ai/voltagent), [`@automatio-ai/strands`](https://www.npmjs.com/package/@automatio-ai/strands), [`@automatio-ai/anthropic`](https://www.npmjs.com/package/@automatio-ai/anthropic), [`@automatio-ai/google-adk`](https://www.npmjs.com/package/@automatio-ai/google-adk), [`genkitx-automatio`](https://www.npmjs.com/package/genkitx-automatio).
 
 Calls spend credits of the key's owner; prices are in the [API documentation](https://automatio.ai/api-docs). MIT licence. Questions: support@automatio.ai
