@@ -11,6 +11,7 @@ Packages for the [Automatio](https://automatio.ai) API: give an AI agent a task,
 | [`genkitx-automatio`](packages/genkit) | Genkit |
 | [`@automatio-ai/voltagent`](packages/voltagent) | VoltAgent |
 | [`@automatio-ai/strands`](packages/strands) | Strands Agents (TypeScript) |
+| [`@automatio-ai/tanstack-ai`](packages/tanstack-ai) | TanStack AI |
 | [`@automatio-ai/anthropic`](packages/anthropic) | The tool runner of the Anthropic SDK |
 | [`@automatio-ai/google-adk`](packages/google-adk) | Google Agent Development Kit (TypeScript) |
 | [`@automatio-ai/ai-sdk`](https://github.com/automatio-co/automatio-ai-sdk) | AI SDK, in its own repository |

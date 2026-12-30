@@ -1,0 +1,53 @@
+{
+  "name": "@automatio-ai/tanstack-ai",
+  "version": "0.1.0",
+  "description": "Automatio server tools for TanStack AI: give a task to a separate agent, search the web, read a page, take a screenshot",
+  "keywords": [
+    "tanstack-ai",
+    "tanstack",
+    "automatio",
+    "ai-agent",
+    "web-search",
+    "tools"
+  ],
+  "license": "MIT",
+  "author": "Automatio <support@automatio.ai> (https://automatio.ai)",
+  "homepage": "https://automatio.ai",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/automatio-co/automatio-js.git",
+    "directory": "packages/tanstack-ai"
+  },
+  "bugs": "https://github.com/automatio-co/automatio-js/issues",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "automatio": "^0.1.0"
+  },
+  "peerDependencies": {
+    "@tanstack/ai": "^1.0.0"
+  },
+  "devDependencies": {
+    "@tanstack/ai": "^1.16.0"
+  }
+}
