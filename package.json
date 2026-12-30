@@ -1,0 +1,12 @@
+{
+  "name": "automatio-js",
+  "private": true,
+  "type": "module",
+  "workspaces": ["packages/client", "packages/*"],
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "test": "npm run build && npm test --workspaces --if-present"
+  },
+  "devDependencies": { "@types/node": "^22", "typescript": "^5.9.0", "zod": "^4.1.8" }
+}

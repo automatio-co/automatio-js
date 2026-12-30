@@ -1,0 +1,56 @@
+{
+  "name": "@automatio-ai/mastra",
+  "version": "0.1.0",
+  "description": "Automatio tools for Mastra: give a task to a separate agent, search the web, read a page, take a screenshot",
+  "keywords": [
+    "mastra",
+    "mastra-tools",
+    "automatio",
+    "ai-agent",
+    "web-search",
+    "tools"
+  ],
+  "license": "MIT",
+  "author": "Automatio <support@automatio.ai> (https://automatio.ai)",
+  "homepage": "https://automatio.ai",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/automatio-co/automatio-js.git",
+    "directory": "packages/mastra"
+  },
+  "bugs": "https://github.com/automatio-co/automatio-js/issues",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "automatio": "^0.1.0"
+  },
+  "peerDependencies": {
+    "@mastra/core": "^1.0.0",
+    "zod": "^3.25.76 || ^4.1.8"
+  },
+  "devDependencies": {
+    "@mastra/core": "^1.91.0",
+    "zod": "^4.1.8",
+    "ai": "^6.0.0"
+  }
+}

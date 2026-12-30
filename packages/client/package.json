@@ -1,0 +1,22 @@
+{
+  "name": "automatio",
+  "version": "0.1.0",
+  "description": "Client for the Automatio API: give an AI agent a task, search the web, read a page, take a screenshot",
+  "keywords": ["automatio", "ai", "ai-agent", "agent", "browser-agent", "web-search", "screenshot", "tools", "sdk"],
+  "license": "MIT",
+  "author": "Automatio <support@automatio.ai> (https://automatio.ai)",
+  "homepage": "https://automatio.ai",
+  "repository": { "type": "git", "url": "git+https://github.com/automatio-co/automatio-js.git", "directory": "packages/client" },
+  "bugs": "https://github.com/automatio-co/automatio-js/issues",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" },
+    "./tools": { "types": "./dist/tools.d.ts", "default": "./dist/tools.js" }
+  },
+  "types": "./dist/index.d.ts",
+  "files": ["dist"],
+  "engines": { "node": ">=20" },
+  "publishConfig": { "access": "public" },
+  "scripts": { "build": "tsc -p tsconfig.json", "test": "node --test test/*.test.mjs" }
+}

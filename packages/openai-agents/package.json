@@ -1,0 +1,22 @@
+{
+  "name": "@automatio-ai/openai-agents",
+  "version": "0.1.0",
+  "description": "Automatio tools for the OpenAI Agents SDK: give a task to a separate agent, search the web, read a page, take a screenshot",
+  "keywords": ["openai", "openai-agents", "agents-sdk", "automatio", "ai-agent", "web-search", "tools"],
+  "license": "MIT",
+  "author": "Automatio <support@automatio.ai> (https://automatio.ai)",
+  "homepage": "https://automatio.ai",
+  "repository": { "type": "git", "url": "git+https://github.com/automatio-co/automatio-js.git", "directory": "packages/openai-agents" },
+  "bugs": "https://github.com/automatio-co/automatio-js/issues",
+  "type": "module",
+  "sideEffects": false,
+  "exports": { ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" } },
+  "types": "./dist/index.d.ts",
+  "files": ["dist"],
+  "engines": { "node": ">=22" },
+  "publishConfig": { "access": "public" },
+  "scripts": { "build": "tsc -p tsconfig.json", "test": "node --test test/*.test.mjs" },
+  "dependencies": { "automatio": "^0.1.0" },
+  "peerDependencies": { "@openai/agents": ">=0.4.0 <1" },
+  "devDependencies": { "@openai/agents": "^0.25.0" }
+}
