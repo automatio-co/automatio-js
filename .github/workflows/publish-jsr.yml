@@ -1,0 +1,16 @@
+# Publishes packages/client to https://jsr.io/@automatio/client: run it by hand. JSR trusts this repository, so there is no token.
+name: Publish to JSR
+on: workflow_dispatch
+permissions: { contents: read }
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions: { contents: read, id-token: write }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm }
+      - run: npm ci
+      - run: npm test
+      - run: npx -y jsr publish
+        working-directory: packages/client

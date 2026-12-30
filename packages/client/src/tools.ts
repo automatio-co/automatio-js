@@ -9,7 +9,7 @@ import {
   type SearchResult,
   type Task,
   type WaitOptions,
-} from "./index.js";
+} from "./index.ts";
 
 /** One tool for a model: its name, its description, its input as JSON Schema, and the call. */
 export interface AgentTool<Input, Output> {
